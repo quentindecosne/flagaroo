@@ -1,0 +1,452 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A1234567123456781234567A /* FlagarooApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1234567123456781234567B /* FlagarooApp.swift */; };
+		A1234567123456781234567C /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1234567123456781234567D /* ContentView.swift */; };
+		A1234567123456781234567E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1234567123456781234567F /* Assets.xcassets */; };
+		A1234567123456781234568A /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1234567123456781234568B /* Preview Assets.xcassets */; };
+		B1111111111111111111111A1 /* Country.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1111111111111111111111A2 /* Country.swift */; };
+		B1111111111111111111111B1 /* City.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1111111111111111111111B2 /* City.swift */; };
+		B1111111111111111111111C1 /* GameModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1111111111111111111111C2 /* GameModels.swift */; };
+		B1111111111111111111111D1 /* GameEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1111111111111111111111D2 /* GameEngine.swift */; };
+		B1111111111111111111111E1 /* LocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1111111111111111111111E2 /* LocationService.swift */; };
+		B1111111111111111111111F1 /* DataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1111111111111111111111F2 /* DataManager.swift */; };
+		B1111111111111111111111G1 /* FlaggleGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1111111111111111111111G2 /* FlaggleGameView.swift */; };
+		B1111111111111111111111H1 /* FlaggleViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1111111111111111111111H2 /* FlaggleViewModel.swift */; };
+		B1111111111111111111111I1 /* CapitalQuizView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1111111111111111111111I2 /* CapitalQuizView.swift */; };
+		B1111111111111111111111J1 /* CapitalQuizViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1111111111111111111111J2 /* CapitalQuizViewModel.swift */; };
+		B1111111111111111111111K1 /* CityGuesserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1111111111111111111111K2 /* CityGuesserView.swift */; };
+		B1111111111111111111111L1 /* CityGuesserViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1111111111111111111111L2 /* CityGuesserViewModel.swift */; };
+		B2222222222222222222222A1 /* countries.json in Resources */ = {isa = PBXBuildFile; fileRef = B2222222222222222222222A2 /* countries.json */; };
+		B2222222222222222222222B1 /* cities.json in Resources */ = {isa = PBXBuildFile; fileRef = B2222222222222222222222B2 /* cities.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A1234567123456781234567B /* FlagarooApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlagarooApp.swift; sourceTree = "<group>"; };
+		A1234567123456781234567D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A1234567123456781234567F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A1234567123456781234568B /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		A1234567123456781234568C /* Flagaroo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Flagaroo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B1111111111111111111111A2 /* Country.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Country.swift; sourceTree = "<group>"; };
+		B1111111111111111111111B2 /* City.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = City.swift; sourceTree = "<group>"; };
+		B1111111111111111111111C2 /* GameModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameModels.swift; sourceTree = "<group>"; };
+		B1111111111111111111111D2 /* GameEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameEngine.swift; sourceTree = "<group>"; };
+		B1111111111111111111111E2 /* LocationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationService.swift; sourceTree = "<group>"; };
+		B1111111111111111111111F2 /* DataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataManager.swift; sourceTree = "<group>"; };
+		B1111111111111111111111G2 /* FlaggleGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlaggleGameView.swift; sourceTree = "<group>"; };
+		B1111111111111111111111H2 /* FlaggleViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlaggleViewModel.swift; sourceTree = "<group>"; };
+		B1111111111111111111111I2 /* CapitalQuizView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CapitalQuizView.swift; sourceTree = "<group>"; };
+		B1111111111111111111111J2 /* CapitalQuizViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CapitalQuizViewModel.swift; sourceTree = "<group>"; };
+		B1111111111111111111111K2 /* CityGuesserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CityGuesserView.swift; sourceTree = "<group>"; };
+		B1111111111111111111111L2 /* CityGuesserViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CityGuesserViewModel.swift; sourceTree = "<group>"; };
+		B2222222222222222222222A2 /* countries.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = countries.json; sourceTree = "<group>"; };
+		B2222222222222222222222B2 /* cities.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = cities.json; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A1234567123456781234568D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A1234567123456781234568E /* Flagaroo */ = {
+			isa = PBXGroup;
+			children = (
+				A1234567123456781234568F /* App */,
+				A1234567123456781234569A /* Models */,
+				A1234567123456781234569B /* Views */,
+				A1234567123456781234569C /* Services */,
+				A1234567123456781234569D /* Utilities */,
+				A1234567123456781234569E /* Resources */,
+			);
+			path = Flagaroo;
+			sourceTree = "<group>";
+		};
+		A1234567123456781234568F /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A1234567123456781234567B /* FlagarooApp.swift */,
+				A1234567123456781234567D /* ContentView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A1234567123456781234569A /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B1111111111111111111111A2 /* Country.swift */,
+				B1111111111111111111111B2 /* City.swift */,
+				B1111111111111111111111C2 /* GameModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A1234567123456781234569B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B1111111111111111111111G2 /* FlaggleGameView.swift */,
+				B1111111111111111111111I2 /* CapitalQuizView.swift */,
+				B1111111111111111111111K2 /* CityGuesserView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A1234567123456781234569C /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B1111111111111111111111D2 /* GameEngine.swift */,
+				B1111111111111111111111E2 /* LocationService.swift */,
+				B1111111111111111111111F2 /* DataManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A1234567123456781234569D /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				B1111111111111111111111H2 /* FlaggleViewModel.swift */,
+				B1111111111111111111111J2 /* CapitalQuizViewModel.swift */,
+				B1111111111111111111111L2 /* CityGuesserViewModel.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		A1234567123456781234569E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A1234567123456781234567F /* Assets.xcassets */,
+				B2222222222222222222222A2 /* countries.json */,
+				B2222222222222222222222B2 /* cities.json */,
+				A1234567123456781234569F /* Preview Content */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A1234567123456781234569F /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				A1234567123456781234568B /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		A123456712345678123456AA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A1234567123456781234568C /* Flagaroo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A123456712345678123456AB = {
+			isa = PBXGroup;
+			children = (
+				A1234567123456781234568E /* Flagaroo */,
+				A123456712345678123456AA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A123456712345678123456AC /* Flagaroo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A123456712345678123456AD /* Build configuration list for PBXNativeTarget "Flagaroo" */;
+			buildPhases = (
+				A123456712345678123456AE /* Sources */,
+				A1234567123456781234568D /* Frameworks */,
+				A123456712345678123456AF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Flagaroo;
+			productName = Flagaroo;
+			productReference = A1234567123456781234568C /* Flagaroo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A123456712345678123456BA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					A123456712345678123456AC = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A123456712345678123456BB /* Build configuration list for PBXProject "Flagaroo" */;
+			compatibilityVersion = "Xcode 12.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A123456712345678123456AB;
+			productRefGroup = A123456712345678123456AA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A123456712345678123456AC /* Flagaroo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A123456712345678123456AF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1234567123456781234568A /* Preview Assets.xcassets in Resources */,
+				A1234567123456781234567E /* Assets.xcassets in Resources */,
+				B2222222222222222222222A1 /* countries.json in Resources */,
+				B2222222222222222222222B1 /* cities.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A123456712345678123456AE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1234567123456781234567C /* ContentView.swift in Sources */,
+				A1234567123456781234567A /* FlagarooApp.swift in Sources */,
+				B1111111111111111111111A1 /* Country.swift in Sources */,
+				B1111111111111111111111B1 /* City.swift in Sources */,
+				B1111111111111111111111C1 /* GameModels.swift in Sources */,
+				B1111111111111111111111D1 /* GameEngine.swift in Sources */,
+				B1111111111111111111111E1 /* LocationService.swift in Sources */,
+				B1111111111111111111111F1 /* DataManager.swift in Sources */,
+				B1111111111111111111111G1 /* FlaggleGameView.swift in Sources */,
+				B1111111111111111111111H1 /* FlaggleViewModel.swift in Sources */,
+				B1111111111111111111111I1 /* CapitalQuizView.swift in Sources */,
+				B1111111111111111111111J1 /* CapitalQuizViewModel.swift in Sources */,
+				B1111111111111111111111K1 /* CityGuesserView.swift in Sources */,
+				B1111111111111111111111L1 /* CityGuesserViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A123456712345678123456BC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 8UUFGDFC89;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A123456712345678123456BD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 8UUFGDFC89;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A123456712345678123456BE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Flagaroo/Resources/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = fr.octostudio.flagaroo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A123456712345678123456BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Flagaroo/Resources/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = fr.octostudio.flagaroo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A123456712345678123456AD /* Build configuration list for PBXNativeTarget "Flagaroo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A123456712345678123456BE /* Debug */,
+				A123456712345678123456BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A123456712345678123456BB /* Build configuration list for PBXProject "Flagaroo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A123456712345678123456BC /* Debug */,
+				A123456712345678123456BD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A123456712345678123456BA /* Project object */;
+}

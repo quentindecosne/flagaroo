@@ -1,0 +1,158 @@
+[
+  {
+    "name": "Amsterdam",
+    "country": "Netherlands",
+    "population": 900000,
+    "continent": "Europe",
+    "isCapital": true,
+    "hints": [
+      "Known for its canals and cycling culture",
+      "Home to famous museums like the Van Gogh Museum",
+      "The capital of the Netherlands",
+      "Famous for its coffee shops and liberal attitudes"
+    ]
+  },
+  {
+    "name": "Barcelona",
+    "country": "Spain",
+    "population": 1600000,
+    "continent": "Europe",
+    "isCapital": false,
+    "hints": [
+      "Famous for Gaudí's architecture including Sagrada Familia",
+      "Located on the Mediterranean coast",
+      "Home to FC Barcelona football club",
+      "Second largest city in Spain"
+    ]
+  },
+  {
+    "name": "Sydney",
+    "country": "Australia",
+    "population": 5300000,
+    "continent": "Oceania",
+    "isCapital": false,
+    "hints": [
+      "Famous for its Opera House and Harbour Bridge",
+      "Largest city in Australia",
+      "Located in New South Wales",
+      "Hosted the 2000 Summer Olympics"
+    ]
+  },
+  {
+    "name": "Tokyo",
+    "country": "Japan",
+    "population": 14000000,
+    "continent": "Asia",
+    "isCapital": true,
+    "hints": [
+      "Most populous metropolitan area in the world",
+      "Capital of Japan",
+      "Famous for its neon lights and technology",
+      "Hosted the 2020 Olympics (held in 2021)"
+    ]
+  },
+  {
+    "name": "New York",
+    "country": "United States",
+    "population": 8400000,
+    "continent": "North America",
+    "isCapital": false,
+    "hints": [
+      "Known as 'The Big Apple'",
+      "Home to the Statue of Liberty",
+      "Most populous city in the United States",
+      "Financial center with Wall Street"
+    ]
+  },
+  {
+    "name": "London",
+    "country": "United Kingdom",
+    "population": 9000000,
+    "continent": "Europe",
+    "isCapital": true,
+    "hints": [
+      "Home to Big Ben and the Tower of London",
+      "Capital of England and the UK",
+      "Famous for its red double-decker buses",
+      "The Thames River flows through it"
+    ]
+  },
+  {
+    "name": "Paris",
+    "country": "France",
+    "population": 2200000,
+    "continent": "Europe",
+    "isCapital": true,
+    "hints": [
+      "Known as the 'City of Light'",
+      "Home to the Eiffel Tower",
+      "Capital of France",
+      "Famous for its fashion and cuisine"
+    ]
+  },
+  {
+    "name": "Rome",
+    "country": "Italy",
+    "population": 2800000,
+    "continent": "Europe",
+    "isCapital": true,
+    "hints": [
+      "The 'Eternal City'",
+      "Home to the Colosseum and Vatican City",
+      "Capital of Italy",
+      "Center of the ancient Roman Empire"
+    ]
+  },
+  {
+    "name": "Berlin",
+    "country": "Germany",
+    "population": 3700000,
+    "continent": "Europe",
+    "isCapital": true,
+    "hints": [
+      "Was divided by a wall until 1989",
+      "Capital of Germany",
+      "Known for its vibrant nightlife",
+      "Home to the Brandenburg Gate"
+    ]
+  },
+  {
+    "name": "Mumbai",
+    "country": "India",
+    "population": 20000000,
+    "continent": "Asia",
+    "isCapital": false,
+    "hints": [
+      "Financial capital of India",
+      "Home to Bollywood film industry",
+      "Most populous city in India",
+      "Located on the west coast of India"
+    ]
+  },
+  {
+    "name": "Cairo",
+    "country": "Egypt",
+    "population": 10000000,
+    "continent": "Africa",
+    "isCapital": true,
+    "hints": [
+      "Near the Great Pyramids of Giza",
+      "Capital of Egypt",
+      "Located along the Nile River",
+      "Known as 'The City of a Thousand Minarets'"
+    ]
+  },
+  {
+    "name": "Istanbul",
+    "country": "Turkey",
+    "population": 15500000,
+    "continent": "Europe/Asia",
+    "isCapital": false,
+    "hints": [
+      "Straddles two continents",
+      "Former capital of the Ottoman Empire",
+      "Home to the Hagia Sophia",
+      "Largest city in Turkey"
+    ]
+  }
+]

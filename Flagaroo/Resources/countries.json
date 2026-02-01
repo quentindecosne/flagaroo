@@ -1,0 +1,167 @@
+[
+  {
+    "name": "France",
+    "code": "FR",
+    "capital": "Paris",
+    "continent": "Europe",
+    "population": 67000000,
+    "currency": "Euro",
+    "flagEmoji": "🇫🇷",
+    "coordinates": {"latitude": 46.2276, "longitude": 2.2137},
+    "neighboringCountries": ["Spain", "Italy", "Germany", "Belgium", "Luxembourg", "Switzerland", "Monaco", "Andorra"]
+  },
+  {
+    "name": "Germany",
+    "code": "DE",
+    "capital": "Berlin",
+    "continent": "Europe",
+    "population": 83000000,
+    "currency": "Euro",
+    "flagEmoji": "🇩🇪",
+    "coordinates": {"latitude": 51.1657, "longitude": 10.4515},
+    "neighboringCountries": ["France", "Poland", "Czech Republic", "Austria", "Switzerland", "Belgium", "Luxembourg", "Netherlands", "Denmark"]
+  },
+  {
+    "name": "Japan",
+    "code": "JP",
+    "capital": "Tokyo",
+    "continent": "Asia",
+    "population": 125000000,
+    "currency": "Yen",
+    "flagEmoji": "🇯🇵",
+    "coordinates": {"latitude": 36.2048, "longitude": 138.2529},
+    "neighboringCountries": []
+  },
+  {
+    "name": "Brazil",
+    "code": "BR",
+    "capital": "Brasília",
+    "continent": "South America",
+    "population": 215000000,
+    "currency": "Real",
+    "flagEmoji": "🇧🇷",
+    "coordinates": {"latitude": -14.2350, "longitude": -51.9253},
+    "neighboringCountries": ["Argentina", "Bolivia", "Colombia", "French Guiana", "Guyana", "Paraguay", "Peru", "Suriname", "Uruguay", "Venezuela"]
+  },
+  {
+    "name": "Australia",
+    "code": "AU",
+    "capital": "Canberra",
+    "continent": "Oceania",
+    "population": 25000000,
+    "currency": "Australian Dollar",
+    "flagEmoji": "🇦🇺",
+    "coordinates": {"latitude": -25.2744, "longitude": 133.7751},
+    "neighboringCountries": []
+  },
+  {
+    "name": "Canada",
+    "code": "CA",
+    "capital": "Ottawa",
+    "continent": "North America",
+    "population": 38000000,
+    "currency": "Canadian Dollar",
+    "flagEmoji": "🇨🇦",
+    "coordinates": {"latitude": 56.1304, "longitude": -106.3468},
+    "neighboringCountries": ["United States"]
+  },
+  {
+    "name": "India",
+    "code": "IN",
+    "capital": "New Delhi",
+    "continent": "Asia",
+    "population": 1400000000,
+    "currency": "Rupee",
+    "flagEmoji": "🇮🇳",
+    "coordinates": {"latitude": 20.5937, "longitude": 78.9629},
+    "neighboringCountries": ["Pakistan", "China", "Nepal", "Bhutan", "Bangladesh", "Myanmar"]
+  },
+  {
+    "name": "United Kingdom",
+    "code": "GB",
+    "capital": "London",
+    "continent": "Europe",
+    "population": 67000000,
+    "currency": "Pound Sterling",
+    "flagEmoji": "🇬🇧",
+    "coordinates": {"latitude": 55.3781, "longitude": -3.4360},
+    "neighboringCountries": ["Ireland"]
+  },
+  {
+    "name": "United States",
+    "code": "US",
+    "capital": "Washington D.C.",
+    "continent": "North America",
+    "population": 331000000,
+    "currency": "US Dollar",
+    "flagEmoji": "🇺🇸",
+    "coordinates": {"latitude": 39.8283, "longitude": -98.5795},
+    "neighboringCountries": ["Canada", "Mexico"]
+  },
+  {
+    "name": "Italy",
+    "code": "IT",
+    "capital": "Rome",
+    "continent": "Europe",
+    "population": 60000000,
+    "currency": "Euro",
+    "flagEmoji": "🇮🇹",
+    "coordinates": {"latitude": 41.8719, "longitude": 12.5674},
+    "neighboringCountries": ["France", "Switzerland", "Austria", "Slovenia", "Vatican City", "San Marino"]
+  },
+  {
+    "name": "Spain",
+    "code": "ES",
+    "capital": "Madrid",
+    "continent": "Europe",
+    "population": 47000000,
+    "currency": "Euro",
+    "flagEmoji": "🇪🇸",
+    "coordinates": {"latitude": 40.4637, "longitude": -3.7492},
+    "neighboringCountries": ["France", "Portugal", "Andorra", "Morocco"]
+  },
+  {
+    "name": "China",
+    "code": "CN",
+    "capital": "Beijing",
+    "continent": "Asia",
+    "population": 1440000000,
+    "currency": "Yuan",
+    "flagEmoji": "🇨🇳",
+    "coordinates": {"latitude": 35.8617, "longitude": 104.1954},
+    "neighboringCountries": ["Russia", "Mongolia", "Kazakhstan", "Kyrgyzstan", "Tajikistan", "Afghanistan", "Pakistan", "India", "Nepal", "Bhutan", "Myanmar", "Laos", "Vietnam", "North Korea"]
+  },
+  {
+    "name": "Russia",
+    "code": "RU",
+    "capital": "Moscow",
+    "continent": "Europe/Asia",
+    "population": 146000000,
+    "currency": "Ruble",
+    "flagEmoji": "🇷🇺",
+    "coordinates": {"latitude": 61.5240, "longitude": 105.3188},
+    "neighboringCountries": ["Norway", "Finland", "Estonia", "Latvia", "Lithuania", "Poland", "Belarus", "Ukraine", "Georgia", "Azerbaijan", "Kazakhstan", "China", "Mongolia", "North Korea"]
+  },
+  {
+    "name": "Mexico",
+    "code": "MX",
+    "capital": "Mexico City",
+    "continent": "North America",
+    "population": 128000000,
+    "currency": "Peso",
+    "flagEmoji": "🇲🇽",
+    "coordinates": {"latitude": 23.6345, "longitude": -102.5528},
+    "neighboringCountries": ["United States", "Guatemala", "Belize"]
+  },
+  {
+    "name": "Argentina",
+    "code": "AR",
+    "capital": "Buenos Aires",
+    "continent": "South America",
+    "population": 45000000,
+    "currency": "Peso",
+    "flagEmoji": "🇦🇷",
+    "coordinates": {"latitude": -38.4161, "longitude": -63.6167},
+    "neighboringCountries": ["Chile", "Bolivia", "Paraguay", "Brazil", "Uruguay"]
+  }
+]
